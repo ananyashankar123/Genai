@@ -1,0 +1,23 @@
+# GEN AI Lab — Cursor / agent rules
+
+## Styling
+
+- Use **Tailwind CSS** for all component styling (utility classes in `className`).
+- Do **not** use inline CSS: no `style={{ ... }}` props, no inline `style` attributes in HTML unless there is literally no Tailwind-compatible alternative—and then prefer CSS variables + Tailwind over raw inline styles.
+
+## Testing (JavaScript / TypeScript)
+
+- Use **Vitest** only for JS/TS unit and component tests.
+- Do **not** add Jest, `jest.config`, `@types/jest`, or Jest globals for new work in this repo.
+
+## TypeScript
+
+- **Strict mode only**: `compilerOptions.strict` must be `true` in every `tsconfig` that builds app or test code. No weakening strictness for convenience.
+
+## Accessibility
+
+- All **interactive** elements (buttons, links acting as buttons, icon-only controls, toggles, inputs without a visible label, etc.) must expose an accessible name via **`aria-label`**, **`aria-labelledby`**, or unambiguous visible text associated with the control (e.g. proper `<label htmlFor>`).
+
+## Python backend
+
+- Use **FastAPI** for HTTP APIs in this project. Do not introduce Flask, Django, or other Python web frameworks for new backend code unless explicitly instructed to migrate.
